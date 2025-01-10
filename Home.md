@@ -5,6 +5,7 @@ You can reach me at [josephine.elder@mail.utoronto.ca](mailto:josephine.elder@ma
 
 
 # Journal
+1. [Going Through Course Setup](https://github.com/bcb420-2025/Josephine_Elder/wiki/Home/Journal/Going%20Through%20Course%20Setup)
 
 
 
