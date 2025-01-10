@@ -1,0 +1,1 @@
+Successfully created new docker image
