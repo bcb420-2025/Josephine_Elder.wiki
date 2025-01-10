@@ -1,8 +1,8 @@
 ### Tasks
-1. Submit issue to student wiki repo
-2. Set up wiki page
-3. Start course journal
-4. Add links to main student wiki page
-5. Download and install docker
-6. Create new image and container
+1. Submit issue to student wiki repo -- DONE
+2. Set up wiki page -- DONE
+3. Start course journal -- DONE
+4. Add links to main student wiki page -- DONE
+5. Download and install docker -- DONE
+6. Create new image and container -- DONE
 7. Document progress in journal
