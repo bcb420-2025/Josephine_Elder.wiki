@@ -7,6 +7,8 @@ You can reach me at [josephine.elder@mail.utoronto.ca](mailto:josephine.elder@ma
 # Journal
 1. [Account Set Up](https://github.com/bcb420-2025/Josephine_Elder/wiki/Account-Set-Up)
 2. [Docker](https://github.com/bcb420-2025/Josephine_Elder/wiki/Docker)
+3. [Basic Course Prep](https://github.com/bcb420-2025/Josephine_Elder/wiki/Basic-Course-Prep)
+
 
 
 
