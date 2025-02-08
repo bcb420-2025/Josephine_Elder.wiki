@@ -13,8 +13,8 @@ Associated paper: [here](https://pubmed.ncbi.nlm.nih.gov/39298313/)
   * All mRNAs, including viral mRNAs are susceptible to BGLF5 cleavage
 * Study to understand the effects of BGLF5 effects under physiological conditions
 * Using recombinant EBV that expresses GFP in early infection and RFP in late infection
-  *Using a dual-fluorescent lytic reporter (DFLR)
-  *Transformation of primary B cells via infection w DFLR EBV into lymphoblastoid cell lines (LCL)
+  * Using a dual-fluorescent lytic reporter (DFLR)
+  * Transformation of primary B cells via infection w DFLR EBV into lymphoblastoid cell lines (LCL)
 * Using recombinant virus
   * Non-essential BXLF1 ORF replaced with GFP (mGL) for early phase visualization
   * RFP (mSI) expressed downstream of BILF2 ORF
