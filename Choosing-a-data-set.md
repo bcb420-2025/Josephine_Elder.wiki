@@ -4,8 +4,8 @@
 3. [GSE275931](https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE275931): Exposure to the antiretroviral drug dolutegravir impairs structure and neurogenesis in a forebrain organoid model of human embryonic cortical development
 
 ## Selected Dataset
-Associated paper: [here](https://pubmed.ncbi.nlm.nih.gov/39298313/) \
-Notes on paper:
+Associated paper: [here](https://pubmed.ncbi.nlm.nih.gov/39298313/)
+### Notes on paper:
 * Epstein-Barr virus
 * Member of gammaherpesvirus family
 * Latent infection in memory B lymphocytes
