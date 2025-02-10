@@ -29,4 +29,4 @@ Associated paper: [here](https://pubmed.ncbi.nlm.nih.gov/39298313/)
 
 ### File Format
 Files attached in a TAR format: used to compress multiple files into one file. \
-Use `untar()` to access all files in R
+Use `untar(tarfile = "file path", exdir = "directory to put files")` to access all files in R
