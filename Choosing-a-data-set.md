@@ -27,4 +27,6 @@ Associated paper: [here](https://pubmed.ncbi.nlm.nih.gov/39298313/)
 * Gene expression quantification performed using RSEM
 * FPKM values obtained from RSEM
 
-
+### File Format
+Files attached in a TAR format: used to compress multiple files into one file. \
+Use `untar()` to access all files in R
